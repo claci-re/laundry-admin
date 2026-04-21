@@ -1,59 +1,78 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Laundry Melati - Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Laundry Melati adalah aplikasi manajemen operasional laundry berbasis web yang dirancang untuk mempercepat proses administrasi, mulai dari pencatatan transaksi, manajemen pelanggan, hingga pelaporan keuangan otomatis. 
 
-## About Laravel
+Dibuat dengan **Laravel 12** dan **Tailwind CSS** untuk performa yang optimal dan antarmuka yang modern (Clean UI).
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **📊 Dashboard Interaktif**: Monitoring uang masuk, piutang, pengeluaran, dan status cucian secara real-time.
+- **🧾 Smart Invoicing**: Generate kode invoice otomatis dengan format serial tahunan dan urutan alfabet (Contoh: `INV-20260405-0001AA`).
+- **⏳ Flexible Estimation**: Perhitungan estimasi selesai otomatis berdasarkan jam atau hari sesuai jenis layanan.
+- **💸 Financial Reporting**: Laporan laba bersih harian, mingguan, dan bulanan yang dapat diekspor ke **PDF** atau **Excel**.
+- **📉 Expense Tracking**: Pencatatan pengeluaran operasional untuk memantau arus kas secara akurat.
+- **👥 Customer Management**: Database pelanggan dengan riwayat transaksi, statistik berat cucian (Kg), dan layanan favorit.
+- **📱 Responsive Design**: Tampilan yang nyaman digunakan baik di perangkat desktop maupun smartphone.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Tech Stack
 
-## Learning Laravel
+- **Framework:** [Laravel 12](https://laravel.com)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com)
+- **Database:** MySQL / MariaDB
+- **Icons:** [Heroicons](https://heroicons.com)
+- **Library Tambahan:** - `DomPDF` (Cetak Resi & Laporan PDF)
+  - `Flatpickr` (Custom Date Picker)
+  - `Alpine.js` (Interaktivitas Dashboard)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 📸 Tampilan Aplikasi
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Dashboard | Daftar Transaksi | Laporan Keuangan |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/20be9b5b-f6f3-4581-bdc1-cd84a7d8b211" width="300" alt="Dashboard"> | <img src="https://github.com/user-attachments/assets/19e2e7c6-0372-41c4-8161-16c660a6cb27" width="300" alt="Daftar Transaksi"> | <img src="https://github.com/user-attachments/assets/c34b0946-7531-4bc7-95e5-9d73c270b8c8" width="300" alt="Laporan Keuangan"> |
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Instalasi Project
 
-### Premium Partners
+Jika ingin menjalankan project ini secara lokal:
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+1. **Clone repository**
+   git clone [https://github.com/claci-re/laundry-admin.git](https://github.com/claci-re/laundry-admin.git)
+   `cd laundry-admin`
 
-## Contributing
+2. **Install dependencies**
+   `composer install`
+   `npm install && npm run dev`
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+4. **Konfigurasi Environment**
+   Copy file `.env.example` menjadi `.env`
+   Atur koneksi database di dalam file `.env`
+   `php artisan key:generate`
 
-## Code of Conduct
+5. **Migrate & Database Setup**
+   `php artisan migrate`
+   
+7. **Jalankan Server**
+   `php artisan serve`
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-## Security Vulnerabilities
+## Preview
+<img width="1919" height="897" alt="image" src="https://github.com/user-attachments/assets/da24bf52-877b-456a-962e-2ae6e72e27a6" />
+<img width="1919" height="896" alt="image" src="https://github.com/user-attachments/assets/74a389fc-52a0-4869-abd1-53853386a128" />
+<img width="1901" height="898" alt="image" src="https://github.com/user-attachments/assets/b0f4be00-06f2-4c92-b6e7-293addae2415" />
+<img width="1919" height="897" alt="image" src="https://github.com/user-attachments/assets/da81f35d-3626-454a-bd92-3b6a5d1ea9cc" />
+<img width="1919" height="897" alt="image" src="https://github.com/user-attachments/assets/0f130c67-d74e-48de-8f5e-183825ea8138" />
+<img width="1919" height="902" alt="image" src="https://github.com/user-attachments/assets/d98b4294-ae5f-4c7f-a511-b2d2fde27687" />
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**========================================**
 
-## License
+Dibuat dan Developed by **ME** karena gaada kegiatan dirumah
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+Butuh bantuan instalasi? `DM IG:@wump.as`
+
+Butuh bantuan ngerjain project laravel buat tugas kuliah? Sekali lagi `DM IG:@wump.as`
+
+
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wump.as)
