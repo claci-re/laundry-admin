@@ -37,7 +37,7 @@ Dibuat dengan **Laravel 12** dan **Tailwind CSS** untuk performa yang optimal da
 Jika ingin menjalankan project ini secara lokal:
 
 1. **Clone repository**
-   git clone [https://github.com/claci-re/laundry-admin.git](https://github.com/claci-re/laundry-admin.git)
+   `git clone` [https://github.com/claci-re/laundry-admin.git](https://github.com/claci-re/laundry-admin.git)
    `cd laundry-admin`
 
 2. **Install dependencies**
